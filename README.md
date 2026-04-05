@@ -3,6 +3,12 @@ Documentation, tools &amp; downloads related to OpenRSF; a framework for ReShade
 
 WARNING: Supremely unfinished. Nothing even close to a pre-aplha.
 
+# Aknowledgements/Credits
+Big thank you for the HDR Den community for letting me use their code for HDR support.
+[SimpleHDRShaders](https://github.com/MaxG2D/ReshadeSimpleHDRShaders) &dashm; source for most of the code,
+Which in turn contains code from [Lilium's HDR Shaders](https://github.com/EndlesslyFlowering/ReShade_HDR_shaders)
+And also [Pumbo's AutoHDR](https://github.com/Filoppi/PumboAutoHDR)
+
 # The gist
 The ORSF consists of two segments:
 
