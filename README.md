@@ -1,7 +1,7 @@
 # OpenRSF
 Documentation, tools &amp; downloads related to OpenRSF; a framework for ReShade developers and users. No more confusing, painful dependencies, less boilerplate.
 
-WARNING: Supremely unfinished. Nothing even close to a pre-aplha.
+WARNING: No support is guaranteed. Feel free to find me on discord to try, though.
 
 # Aknowledgements/Credits
 Big thank you for the HDR Den community for letting me use their code for HDR support.
